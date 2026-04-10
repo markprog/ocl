@@ -1,0 +1,27 @@
+{
+  "name": "ocl",
+  "version": "1.0.0",
+  "description": "OpenClaw gateway: Telegram + Asana + Google Drive",
+  "main": "index.js",
+  "scripts": {
+    "start": "openclaw gateway --port ${OPENCLAW_GATEWAY_PORT:-18789}",
+    "setup": "openclaw setup",
+    "configure": "openclaw configure",
+    "status": "openclaw status",
+    "logs": "openclaw logs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/markprog/ocl.git"
+  },
+  "keywords": ["openclaw", "telegram", "asana", "google-drive"],
+  "author": "markprog",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/markprog/ocl/issues"
+  },
+  "homepage": "https://github.com/markprog/ocl#readme",
+  "dependencies": {
+    "openclaw": "^2026.4.9"
+  }
+}
